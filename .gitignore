@@ -1,6 +1,9 @@
 node_nodules/
 eslint.config.js
-package-lock.json
-package.json
 README.md
-vite.config.js
+node_modules
+.env
+build
+dist
+.DS_Store
+npm-debug.log
